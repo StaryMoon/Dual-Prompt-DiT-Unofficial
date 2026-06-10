@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the original paper."
+title: "Dual Prompting Image Restoration with Diffusion Transformers"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Minghao
+repository-code: "https://github.com/StaryMoon/Dual-Prompt-DiT-Unofficial"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Dual Prompting Image Restoration with Diffusion Transformers"
+  authors:
+  - family-names: Kong
+    given-names: Dehong
+  - family-names: Li
+    given-names: Fan
+  - family-names: Wang
+    given-names: Zhixin
+  - family-names: Xu
+    given-names: Jiaqi
+  - family-names: Pei
+    given-names: Renjing
+  - family-names: Li
+    given-names: Wenbo
+  - family-names: Ren
+    given-names: WenQi
+  conference: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  year: 2025
+  url: "https://openaccess.thecvf.com/content/CVPR2025/html/Kong_Dual_Prompting_Image_Restoration_with_Diffusion_Transformers_CVPR_2025_paper.html"
